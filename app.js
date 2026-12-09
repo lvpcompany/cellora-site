@@ -9,11 +9,20 @@ const P = [
   { id:'9mtnk77', cat:'negocios', name:'Controle de Vendas e Clientes', price:24.90, cover:'capa-vendas.png', desc:'Vendas, status de pagamento, faturamento e ticket médio em um painel.' },
   { id:'vm8eess', cat:'vida', name:'Treino e Evolução', price:14.90, cover:'capa-treino.png', desc:'Séries, cargas e volume por grupo muscular, com gráfico de evolução.' },
   { id:'336rsiu', cat:'vida', name:'Planejamento de Estudos', price:14.90, cover:'capa-estudos.png', desc:'Matérias, horas, progresso e dias restantes até a prova.' },
-  { id:'ua4t3dm', cat:'financas', name:'Contas a Pagar e Receber', price:19.90, cover:'capa-contas.png', desc:'Vencimentos, atrasos e saldo previsto, com alertas automáticos.' }
+  { id:'ua4t3dm', cat:'financas', name:'Contas a Pagar e Receber', price:19.90, cover:'capa-contas.png', desc:'Vencimentos, atrasos e saldo previsto, com alertas automáticos.' },
+  { id:'gjxufna', cat:'vida', name:'Diário Alimentar e Macros', price:19.90, cover:'capa-diario-alimentar.png', desc:'Calorias, proteínas, carboidratos e gorduras por dia, com meta diária.' },
+  { id:'ht6cwu6', cat:'vida', name:'Medidas Corporais e Peso', price:14.90, cover:'capa-medidas.png', desc:'Peso, medidas, IMC e meta, com gráfico da sua evolução.' },
+  { id:'shgnfer', cat:'vida', name:'Controle de Notas e Médias', price:12.90, cover:'capa-notas.png', desc:'Notas por matéria, média, quanto falta para passar e situação.' },
+  { id:'3fop942', cat:'vida', name:'Cronograma de Revisão Espaçada', price:14.90, cover:'capa-revisao.png', desc:'Revisões de 1, 7 e 30 dias calculadas sozinhas, com aviso de atraso.' },
+  { id:'mhu2ngu', cat:'financas', name:'Metas Financeiras e Reserva de Emergência', price:19.90, cover:'capa-metas.png', desc:'Metas com prazo, quanto guardar por mês e calculadora de reserva.' },
+  { id:'ymjpu8e', cat:'financas', name:'Controle de Cartão de Crédito e Dívidas', price:19.90, cover:'capa-cartao.png', desc:'Parcelas, saldo devedor e quanto da renda está comprometido.' },
+  { id:'o3zs47q', cat:'financas', name:'Lista de Compras e Gasto do Mês', price:12.90, cover:'capa-lista-compras.png', desc:'Mercado planejado por categoria, estimado x real e limite do mês.' },
+  { id:'ab2dsi9', cat:'negocios', name:'Precificação e Margem de Lucro', price:24.90, cover:'capa-precificacao.png', desc:'Preço de venda ideal com custo, impostos e margem desejada.' },
+  { id:'i9ss59m', cat:'negocios', name:'Orçamentos e Propostas para Clientes', price:19.90, cover:'capa-orcamentos.png', desc:'Orçamentos enviados, validade, status e taxa de aprovação.' }
 ];
 const B = [
   { id:'3g8v47j', name:'Pacote Finanças Essencial', price:29.90, was:54.70, cover:'capa-pacote-financas.png', items:['Controle Financeiro Pessoal','Orçamento Familiar 50/30/20','Contas a Pagar e Receber'] },
-  { id:'8puw5za', name:'Pacote Completo', price:69.90, was:158.20, cover:'capa-pacote-completo.png', hot:true, items:['As 8 planilhas da Cellora','Finanças, negócios, estudos e treino','Melhor custo por planilha'] },
+  { id:'8puw5za', name:'Pacote Completo', price:69.90, was:158.20, cover:'capa-pacote-completo.png', hot:true, items:['As 8 planilhas essenciais da Cellora','Finanças, negócios, estudos e treino','Melhor custo por planilha'] },
   { id:'6kep7ao', name:'Pacote Negócios', price:44.90, was:94.60, cover:'capa-pacote-negocios.png', items:['Fluxo de Caixa Mensal','Controle de Estoque','Vendas e Clientes + Contas a Pagar'] }
 ];
 const brl = v => 'R$ ' + v.toFixed(2).replace('.', ',');
