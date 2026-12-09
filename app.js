@@ -2,6 +2,12 @@ import * as THREE from 'three';
 
 const CHK = 'https://pay.cakto.com.br/';
 const P = [
+  { id:'mf62gg7', cat:'tributario', name:'ReformaClara: Simulador de IBS e CBS', price:37.00, cover:'capa-reformaclara.jpg', desc:'Compare a carga de hoje com IBS e CBS por regime (Simples, Presumido e Real). Inclui 4 bônus.' },
+  { id:'yjwhuse', cat:'tributario', name:'Calculadora de Preço de Venda com IBS e CBS', price:17.00, cover:'capa-calculadora-ibs.jpg', desc:'Preço sem imposto, imposto a recolher e preço final ao cliente, com créditos de IBS e CBS.' },
+  { id:'7i34ogm', cat:'tributario', name:'Fluxo de Caixa com Split Payment', price:17.00, cover:'capa-fluxo-split.jpg', desc:'Veja como o recolhimento na liquidação do pagamento muda o seu caixa.' },
+  { id:'ux29rqy', cat:'tributario', name:'Kit de Apresentação da Reforma ao Cliente', price:14.00, cover:'capa-kit-apresentacao.jpg', desc:'Material pronto para explicar o impacto da reforma tributária ao cliente.' },
+  { id:'3anurep', cat:'tributario', name:'Carteira de Clientes IBS e CBS (10 clientes)', price:27.00, cover:'capa-carteira.jpg', desc:'Simule o impacto da reforma em até 10 clientes: carga atual e nova carga.' },
+  { id:'3vhdy4e', cat:'tributario', name:'Carteira de Clientes IBS e CBS (30 clientes)', price:47.00, cover:'capa-carteira.jpg', desc:'Simule o impacto da reforma em até 30 clientes de uma vez, com resumo da carteira.' },
   { id:'hhzxjc2', cat:'financas', name:'Controle Financeiro Pessoal', price:19.90, cover:'capa-controle-financeiro.png', desc:'Receitas, despesas, saldo e gráfico por categoria em um resumo automático.' },
   { id:'hjsabed', cat:'negocios', name:'Fluxo de Caixa Mensal', price:24.90, cover:'capa-fluxo-de-caixa.png', desc:'12 meses de entradas e saídas, saldo acumulado e alerta de saldo negativo.' },
   { id:'ve26nvu', cat:'negocios', name:'Controle de Estoque', price:24.90, cover:'capa-estoque.png', desc:'Saldo, valor em estoque e aviso de reposição para cada produto.' },
@@ -26,7 +32,7 @@ const B = [
   { id:'6kep7ao', name:'Pacote Negócios', price:44.90, was:94.60, cover:'capa-pacote-negocios.png', items:['Fluxo de Caixa Mensal','Controle de Estoque','Vendas e Clientes + Contas a Pagar'] }
 ];
 const brl = v => 'R$ ' + v.toFixed(2).replace('.', ',');
-const label = { financas:'Finanças', negocios:'Negócios', vida:'Estudos e treino' };
+const label = { financas:'Finanças', negocios:'Negócios', vida:'Estudos e treino', tributario:'Tributário' };
 
 function card(p, extra = '') {
   return `<article class="card ${extra}" data-cat="${p.cat || ''}">
