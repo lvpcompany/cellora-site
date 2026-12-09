@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cellora | Planilhas Excel e Google Sheets prontas para usar</title>
+<meta name="description" content="Planilhas profissionais de Excel e Google Sheets para finanças, negócios, estudos e treino. Fórmulas prontas, painéis e gráficos. Compra segura, entrega imediata.">
+<meta name="theme-color" content="#071f17">
+<meta property="og:title" content="Cellora | Planilhas Excel e Google Sheets">
+<meta property="og:description" content="Planilhas prontas para organizar finanças, negócio, estudos e treino.">
+<meta property="og:image" content="assets/capas/capa-pacote-completo.png">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="Cellora"><span>Cellora</span></a>
+  <nav>
+    <a href="#produtos">Planilhas</a>
+    <a href="#pacotes">Pacotes</a>
+    <a href="#como">Como funciona</a>
+    <a href="#faq">Dúvidas</a>
+    <a class="btn btn-gold small" href="#pacotes">Ver ofertas</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="bg3d" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow reveal">Excel e Google Sheets</p>
+      <h1 class="reveal">Planilhas que <em>organizam</em><br>sua vida e seu negócio.</h1>
+      <p class="lead reveal">Modelos profissionais, com fórmulas prontas, painéis e gráficos. Abra, preencha e veja os números se organizarem sozinhos.</p>
+      <div class="cta reveal">
+        <a class="btn btn-gold" href="#produtos">Escolher minha planilha</a>
+        <a class="btn btn-ghost" href="#pacotes">Ver pacotes</a>
+      </div>
+      <ul class="trust reveal">
+        <li>Entrega por e-mail</li>
+        <li>Pix, cartão e parcelamento</li>
+        <li>Garantia de 7 dias</li>
+        <li>Suporte direto</li>
+      </ul>
+    </div>
+    <div class="scroll-hint">role para explorar</div>
+  </section>
+
+  <section class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Fluxo de caixa</span><span>Controle financeiro</span><span>Estoque</span><span>Vendas e clientes</span><span>Estudos</span><span>Treino</span><span>Contas a pagar</span><span>Orçamento 50/30/20</span>
+      <span>Fluxo de caixa</span><span>Controle financeiro</span><span>Estoque</span><span>Vendas e clientes</span><span>Estudos</span><span>Treino</span><span>Contas a pagar</span><span>Orçamento 50/30/20</span>
+    </div>
+  </section>
+
+  <section class="section" id="produtos">
+    <div class="wrap">
+      <p class="eyebrow reveal">Planilhas individuais</p>
+      <h2 class="reveal">Escolha a planilha certa para o seu momento</h2>
+      <p class="sub reveal">Cada modelo vem com aba "Como usar", exemplos para começar na hora e funciona no Excel e no Google Sheets.</p>
+      <div class="filters reveal" id="filters">
+        <button class="chip active" data-f="todos">Todas</button>
+        <button class="chip" data-f="financas">Finanças</button>
+        <button class="chip" data-f="negocios">Negócios</button>
+        <button class="chip" data-f="vida">Estudos e treino</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="section dark" id="pacotes">
+    <div class="wrap">
+      <p class="eyebrow reveal">Pacotes com desconto</p>
+      <h2 class="reveal">Leve mais, pague menos</h2>
+      <p class="sub reveal">Os pacotes reúnem as planilhas por um preço melhor que comprar uma a uma.</p>
+      <div class="bundles" id="bundles"></div>
+    </div>
+  </section>
+
+  <section class="section" id="como">
+    <div class="wrap">
+      <p class="eyebrow reveal">Simples assim</p>
+      <h2 class="reveal">Do pagamento ao uso em 3 passos</h2>
+      <div class="steps">
+        <div class="step reveal"><b>1</b><h3>Escolha e compre</h3><p>Pague com Pix ou cartão em um checkout seguro.</p></div>
+        <div class="step reveal"><b>2</b><h3>Receba por e-mail</h3><p>O link de download chega na hora no seu e-mail.</p></div>
+        <div class="step reveal"><b>3</b><h3>Abra e use</h3><p>No Excel ou no Google Sheets, com a aba "Como usar" te guiando.</p></div>
+      </div>
+      <div class="features">
+        <div class="feat reveal"><h3>Fórmulas prontas</h3><p>Totais, saldos e alertas se calculam sozinhos.</p></div>
+        <div class="feat reveal"><h3>Painéis e gráficos</h3><p>Resumos visuais para decidir mais rápido.</p></div>
+        <div class="feat reveal"><h3>Excel e Google Sheets</h3><p>Use no computador, no celular ou na nuvem.</p></div>
+        <div class="feat reveal"><h3>Suporte de verdade</h3><p>Fale com quem criou, pelo Direct ou por e-mail.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="faq">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Dúvidas frequentes</p>
+      <h2 class="reveal">Perguntas e respostas</h2>
+      <div class="faq">
+        <details class="reveal"><summary>Como recebo a planilha?</summary><p>Depois da confirmação do pagamento, o link de download é enviado para o e-mail que você informou no checkout.</p></details>
+        <details class="reveal"><summary>Funciona no Excel e no Google Sheets?</summary><p>Sim. Os arquivos são .xlsx: abra no Excel ou envie para o seu Google Drive e abra com o Google Sheets.</p></details>
+        <details class="reveal"><summary>Preciso saber fórmulas?</summary><p>Não. As fórmulas já estão prontas. Você só preenche as colunas de dados e acompanha o resumo.</p></details>
+        <details class="reveal"><summary>Posso mudar a planilha para o meu caso?</summary><p>Pode. Edite categorias, nomes e linhas à vontade. Os arquivos são seus.</p></details>
+        <details class="reveal"><summary>Tem garantia?</summary><p>Sim, 7 dias de garantia pelo checkout. Se não gostar, peça o reembolso dentro desse prazo.</p></details>
+        <details class="reveal"><summary>E se eu tiver dúvida ou problema?</summary><p>Chame no Instagram @cellora.planilhas ou escreva para cellora.planilhas@gmail.com.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-final">
+    <div class="wrap center">
+      <img class="logo-big reveal" src="assets/logo.png" alt="Cellora">
+      <h2 class="reveal">Organize os números. Ganhe clareza.</h2>
+      <a class="btn btn-gold reveal" href="#produtos">Quero minha planilha</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <div><a class="brand" href="#top"><img src="assets/logo.png" alt="Cellora"><span>Cellora</span></a><p>Planilhas Excel e Google Sheets prontas para usar.</p></div>
+    <div><h4>Contato</h4><a href="https://www.instagram.com/cellora.planilhas/" target="_blank" rel="noopener">Instagram @cellora.planilhas</a><a href="https://www.facebook.com/profile.php?id=61597311360759" target="_blank" rel="noopener">Facebook Cellora</a><a href="mailto:cellora.planilhas@gmail.com">cellora.planilhas@gmail.com</a></div>
+    <div><h4>Legal</h4><a href="termos.html">Termos de uso</a><a href="privacidade.html">Política de privacidade</a></div>
+  </div>
+  <p class="copy">© 2026 Cellora. Todos os direitos reservados.</p>
+</footer>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
