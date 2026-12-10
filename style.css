@@ -100,3 +100,14 @@ h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:14px}
  .foot{grid-template-columns:1fr}.section{padding:80px 5vw}.cursor{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* celular: sem efeitos 3D, toque preciso e leve */
+html.touch .card,html.touch .grid,html.touch .bundles{transform:none!important;transform-style:flat;perspective:none;will-change:auto}
+html.touch .body{transform:none}
+html.touch .card .glare,html.touch .cursor{display:none}
+html.touch .card:hover .cover img{transform:none}
+html.touch .card.reveal,html.touch .card.reveal.in{opacity:1!important;transform:none!important;transition:none!important}
+html.touch .bundle.hot{transform:none}
+html.touch #bg3d{display:none}
+a,button,.btn,.chip{touch-action:manipulation;-webkit-tap-highlight-color:rgba(201,162,75,.25)}
+html.touch .btn.small{min-height:44px;padding:12px 22px}

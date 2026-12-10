@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 
 const CHK = 'https://pay.cakto.com.br/';
+const TOUCH = matchMedia('(hover: none), (pointer: coarse)').matches || innerWidth < 820;
+if (TOUCH) document.documentElement.classList.add('touch');
 const P = [
   { id:'mf62gg7', cat:'tributario', name:'ReformaClara: Simulador de IBS e CBS', price:37.00, cover:'capa-reformaclara.jpg', desc:'Compare a carga de hoje com IBS e CBS por regime (Simples, Presumido e Real). Inclui 4 bônus.' },
   { id:'yjwhuse', cat:'tributario', name:'Calculadora de Preço de Venda com IBS e CBS', price:17.00, cover:'capa-calculadora-ibs.jpg', desc:'Preço sem imposto, imposto a recolher e preço final ao cliente, com créditos de IBS e CBS.' },
@@ -42,7 +44,7 @@ function card(p, extra = '') {
     <div class="body"><h3>${p.name}</h3>
       ${p.items ? '<ul class="list">' + p.items.map(i => '<li>' + i + '</li>').join('') + '</ul>' : '<p>' + p.desc + '</p>'}
       <div class="row"><div class="price">${p.was ? '<small>' + brl(p.was) + '</small>' : ''}${brl(p.price)}</div>
-      <a class="btn btn-gold small" href="${CHK + p.id}" target="_blank" rel="noopener">Comprar</a></div></div></article>`;
+      <a class="btn btn-gold small" href="${CHK + p.id}"${TOUCH ? '' : ' target="_blank" rel="noopener"'}>Comprar</a></div></div></article>`;
 }
 document.getElementById('grid').innerHTML = P.map(p => card(p)).join('');
 document.getElementById('bundles').innerHTML = B.map(b => card(b, 'bundle' + (b.hot ? ' hot' : ''))).join('');
@@ -55,7 +57,7 @@ document.getElementById('filters').addEventListener('click', e => {
 });
 
 /* inclinação 3D dos cartões */
-document.querySelectorAll('.card').forEach(c => {
+if (!TOUCH) document.querySelectorAll('.card').forEach(c => {
   c.addEventListener('mousemove', e => {
     const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
     c.style.transform = `rotateY(${(x - .5) * 14}deg) rotateX(${(.5 - y) * 14}deg) translateZ(8px)`;
@@ -74,7 +76,7 @@ addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', scrollY > 30);
   prog.style.width = (scrollY / (document.body.scrollHeight - innerHeight) * 100) + '%';
 }, { passive: true });
-addEventListener('mousemove', e => { cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px'; });
+if (!TOUCH) addEventListener('mousemove', e => { cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px'; });
 const burger = document.getElementById('burger'), menu = nav.querySelector('nav');
 burger.onclick = () => menu.classList.toggle('open');
 menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
@@ -84,7 +86,7 @@ menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.c
   const cv = document.getElementById('bg3d');
   try {
     const gl = cv.getContext('webgl2') || cv.getContext('webgl');
-    if (!gl || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!gl || TOUCH || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
     R.setPixelRatio(Math.min(devicePixelRatio, 2));
     const S = new THREE.Scene(), C = new THREE.PerspectiveCamera(45, 1, .1, 100); C.position.set(0, 0, 11);
